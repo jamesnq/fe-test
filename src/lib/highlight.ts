@@ -1,7 +1,4 @@
-export type HighlightPart = {
-    type: "text" | "highlight";
-    value: string;
-};
+import type { HighlightPart } from "@/types/search";
 
 export function highlightText(text: string, terms: string[]): HighlightPart[] {
     const normalizedTerms = terms
